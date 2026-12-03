@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Animal-Rights-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-Animal-Rights-Day
 
+![Demo GIF of Happy-Animal-Rights-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Animal-Rights-Day](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Animal-Rights-Day` is a HTML/CSS/JavaScript project.
